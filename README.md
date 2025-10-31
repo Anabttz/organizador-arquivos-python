@@ -1,4 +1,4 @@
-# 🗃️ Sistema de Cadastro com MySQL em Python
+# 🗃️ Organizador de Arquivos em Python
 
 Script simples em Python que organiza automaticamente os arquivos de uma pasta em subpastas, conforme o tipo (imagens, documentos, vídeos, etc).
 
